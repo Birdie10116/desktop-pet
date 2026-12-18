@@ -1,0 +1,26 @@
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# PyInstaller / installer build outputs
+build/
+dist/
+*.spec
+*.log
+archive-list.txt
+
+# Local test / editor artifacts
+.tmp/
+.test-*/
+.test-data*/
+.test-inputs*/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local environment files
+.env
